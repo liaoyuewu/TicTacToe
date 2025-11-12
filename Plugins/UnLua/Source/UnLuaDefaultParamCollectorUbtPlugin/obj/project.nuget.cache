@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0qgOvqb0Wvs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\liaoyuewu\\Documents\\Unreal Projects\\tic-tactics-release_UE5_5\\Plugins\\UnLua\\Source\\UnLuaDefaultParamCollectorUbtPlugin\\UnLuaDefaultParamCollectorUbtPlugin.ubtplugin.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\liaoyuewu\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}
